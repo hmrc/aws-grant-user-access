@@ -85,7 +85,7 @@ cover/
 dmypy.json
 
 # Terraform
-.terraform*
+.terraform.d
 !.terraform-version
 *.tfstate*
 *.tfvars
